@@ -186,8 +186,8 @@ namespace MusicBeePlugin
             about.TargetApplication = "";
             about.Type = PluginType.PanelView;
             about.VersionMajor = 1;
-            about.VersionMinor = 1;
-            about.Revision = 1;
+            about.VersionMinor = 0;
+            about.Revision = 0;
             about.MinInterfaceVersion = MinInterfaceVersion;
             about.MinApiRevision = MinApiRevision;
             about.ReceiveNotifications = ReceiveNotificationFlags.PlayerEvents;

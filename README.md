@@ -2,7 +2,10 @@
 
 A lyrics panel plugin for [MusicBee](https://getmusicbee.com/) that adds support for **enhanced LRC** (word-by-word lyrics), which MusicBee's built-in lyrics panel doesn't support. It docks into the MusicBee layout, so it can replace the default lyrics panel.
 
-<!-- Add a screenshot here, e.g. ![Screenshot](screenshot.png) -->
+<img width="297" height="650" alt="image" src="https://github.com/user-attachments/assets/6259d7d7-ec28-4465-940a-8dd61128e969" /><img width="304" height="648" alt="image" src="https://github.com/user-attachments/assets/14c8919b-7567-4346-9c8c-a6602aa45e0f" /><img width="297" height="269" alt="image" src="https://github.com/user-attachments/assets/e19e0865-56ec-4101-9127-f25bd11f4721" />
+
+
+
 
 ## Features
 
@@ -48,8 +51,7 @@ Voice tags (`v1:`, `v2:`, ...) are optional. Left and right alignment only apply
 
 1. Download `mb_EnhancedLrc.dll` from the [Releases](https://github.com/UjanRoy/mb_EnhancedLrc/releases/) page.
 2. Close MusicBee and copy the DLL into MusicBee's `Plugins` folder.
-3. Start MusicBee and enable **Enhanced LRC** under *Edit → Preferences → Plugins*.
-4. Open MusicBee's panel arrangement, select the lyrics panel area, and switch it to **Enhanced LRC**.
+3. Open MusicBee's panel arrangement, select the lyrics panel area, and switch it to **Enhanced LRC**.
 
 ## Controls
 
